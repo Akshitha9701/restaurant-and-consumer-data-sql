@@ -8,3 +8,5 @@ CREATE TABLE staff_attendance (
     CONSTRAINT fk_attendance_staff FOREIGN KEY (staff_id)
         REFERENCES users(id)
 );
+
+-- hhhhhhhhhhhhhhhhhhhhhhhhh
